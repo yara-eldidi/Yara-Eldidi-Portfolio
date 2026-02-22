@@ -5,6 +5,7 @@ import "swiper/css/navigation";
 import "swiper/css/pagination";
 import gamingImg from "../assets/img/gaming.png"
 import furnitureImg from "../assets/img/furniture.png"
+import eImg from "../assets/img/e-commerce.png"
 import idImg from "../assets/img/id-analyzer.png"
 import crudImg from "../assets/img/CRUD.png"
 import deskImg from "../assets/img/desk-book.png"
@@ -72,6 +73,16 @@ function ProjectsLayout() {
       liveDemo: "https://event-linker-r-s2l3.vercel.app/",
       github: "https://github.com/mohy-walid/EventLinker-R",
     },
+    {
+      id: 7,
+      title: "E-commerce",
+      description:
+        "E-commerce responsive website with clean code",
+      image: eImg,
+      technologies: ["HTML", "CSS", "JS"],
+      liveDemo: "https://yara-eldidi.github.io/E-commerce-html-css-js-/",
+      github: "https://github.com/yara-eldidi/E-commerce-html-css-js-",
+    },
   ];
 
   return (
@@ -113,9 +124,9 @@ function ProjectsLayout() {
           
         >
           {projects.map((project, index) => (
-            <SwiperSlide key={project.id}>
+            <SwiperSlide key={project.id} className="h-full">
               <article
-                className="group bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 dark:bg-[#373a4d] dark:border-2 dark:border-cyan-900"
+                className="group flex flex-col h-full bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 dark:bg-[#373a4d] dark:border-2 dark:border-cyan-900"
                 data-aos="fade-up"
                 data-aos-delay={index * 100}
               >
@@ -137,7 +148,7 @@ function ProjectsLayout() {
                       href={project.liveDemo}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="px-6 py-2 bg-white text-[#3e4a70] rounded-lg font-semibold hover:bg-amber-400 hover:text-white transition-colors duration-300 flex items-center gap-2"
+                      className="px-6 py-2 bg-white text-[#3e4a70] rounded-lg font-semibold hover:bg-amber-400 hover:text-white transition-colors duration-300 flex items-center gap-2 "
                     >
                       Live Demo
                     </a>
@@ -174,7 +185,7 @@ function ProjectsLayout() {
                 </div>
 
                 {/* Project Info */}
-                <div className="p-6">
+                <div className="p-6 flex-1 flex flex-col">
                   <h3 className="text-xl font-bold text-[#3e4a70] mb-3 group-hover:text-amber-500 transition-colors duration-300 dark:text-amber-100">
                     {project.title}
                   </h3>

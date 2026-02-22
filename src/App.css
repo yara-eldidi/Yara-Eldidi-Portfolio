@@ -72,3 +72,11 @@
   opacity: 1;
   background: #3e4a70;
 }
+
+.mySwiper .swiper-wrapper {
+  align-items: stretch;
+}
+
+.mySwiper .swiper-slide {
+  height: auto;
+}
