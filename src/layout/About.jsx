@@ -1,18 +1,50 @@
 function AboutLayout() {
   const skills = [
-    { icon: "fab fa-html5", name: "HTML5", color: "text-red-500" },
-    { icon: "fab fa-css3-alt", name: "CSS3", color: "text-blue-500" },
-    { icon: "fab fa-js-square", name: "JavaScript", color: "text-yellow-500" },
-    { icon: "fab fa-bootstrap", name: "Bootstrap", color: "text-purple-600" },
-    { 
-      icon: "https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg", 
-      name: "Tailwind CSS", 
-      isImage: true 
+    {
+      icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg",
+      name: "Python",
+      isImage: true,
     },
-    { icon: "fab fa-react", name: "React", color: "text-blue-400" },
-    { icon: "fab fa-node-js", name: "Node.js", color: "text-green-500" },
-    { icon: "fab fa-git-alt", name: "Git", color: "text-red-600" },
-    { icon: "fab fa-github", name: "GitHub", color: "text-gray-800" },
+    {
+      icon: "fas fa-database",
+      name: "SQL & MySQL",
+      color: "text-blue-600",
+    },
+    {
+      icon: "fas fa-file-excel",
+      name: "Microsoft Excel",
+      color: "text-emerald-600",
+    },
+    {
+      icon: "fas fa-chart-bar",
+      name: "Power BI",
+      color: "text-amber-500",
+    },
+    {
+      icon: "fas fa-table",
+      name: "Data Cleaning",
+      color: "text-indigo-500",
+    },
+    {
+      icon: "fas fa-project-diagram",
+      name: "Data Modeling",
+      color: "text-purple-600",
+    },
+    {
+      icon: "fab fa-git-alt",
+      name: "Git",
+      color: "text-red-600",
+    },
+    {
+      icon: "fab fa-github",
+      name: "GitHub",
+      color: "text-gray-800 dark:text-gray-200",
+    },
+    {
+      icon: "fab fa-react",
+      name: "React (Bonus)",
+      color: "text-blue-400",
+    },
   ];
 
   return (
@@ -25,23 +57,20 @@ function AboutLayout() {
           </h2>
           <div className="text-gray-700 space-y-4 leading-relaxed dark:text-white">
             <p>
-              I'm Yara Eldidi — a passionate and detail-oriented Front-End
-              Developer specializing in React.js and modern UI development. I'm
-              a Communications Engineering graduate with strong problem-solving
-              skills and a solid foundation in building user-centric web
-              solutions.
+              I&apos;m Yara Eldidi — a Data Analyst and Electrical &amp;
+              Communications Engineering graduate focused on turning raw,
+              unstructured datasets into reliable insights and clear reporting.
             </p>
             <p>
-              I create responsive, clean, and visually appealing interfaces
-              using React, JavaScript, HTML, CSS, Bootstrap, and Tailwind CSS. I
-              have developed landing pages and portfolio projects that reflect
-              real-world scenarios and focus on smooth user experience.
+              I work with Microsoft Excel, SQL, MySQL, Python (Pandas and
+              NumPy), and Power BI to clean data, design relational schemas,
+              track KPIs, and build interactive dashboards that support
+              practical decisions.
             </p>
             <p>
-              I ensure clear communication, timely delivery, and
-              high-quality results. If you're looking for a front-end developer
-              who can bring your ideas to life professionally and efficiently,
-              I'm ready to help!
+              My earlier front-end background with React and modern UI tools
+              gives me an extra edge when presenting data clearly and
+              collaborating across technical teams.
             </p>
           </div>
         </article>
@@ -66,9 +95,14 @@ function AboutLayout() {
                     className="w-12 h-12"
                   />
                 ) : (
-                  <i className={`${skill.icon} text-5xl ${skill.color}`} aria-hidden="true"></i>
+                  <i
+                    className={`${skill.icon} text-5xl ${skill.color}`}
+                    aria-hidden="true"
+                  ></i>
                 )}
-                <h3 className="mt-3 text-base font-semibold text-gray-800 dark:text-white">{skill.name}</h3>
+                <h3 className="mt-3 text-base font-semibold text-gray-800 dark:text-white">
+                  {skill.name}
+                </h3>
               </div>
             ))}
           </div>
@@ -78,4 +112,4 @@ function AboutLayout() {
   );
 }
 
-export default AboutLayout
+export default AboutLayout;

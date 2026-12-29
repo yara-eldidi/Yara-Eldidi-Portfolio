@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import Typewriter from "typewriter-effect";
 import profileImg from "../assets/img/profile.png";
 import ThreeBackground from "../component/ThreeBackground";
-import cvFile from "../../public/cv/Yara Eldidi-Frontend Developer.pdf";
+import cvFile from "../../public/cv/Yara-Eldidi.pdf";
 
 function HeroLayout() {
   const [isVisible, setIsVisible] = useState(false);
@@ -13,9 +13,9 @@ function HeroLayout() {
   }, []);
 
   const descriptions = [
-    "Crafting beautiful, responsive web experiences with clean code and elegant design ",
-    "Specialized in React.js and modern front-end technologies ",
-    "Turning creative ideas into pixel-perfect websites ✨",
+    "Turning raw datasets into clear, actionable insights with SQL, Excel, Python, and Power BI",
+    "Building interactive dashboards and relational data models for smarter decisions",
+    "Electrical & Communications Engineer focused on data analysis and analytics✨",
   ];
 
   const scrollToSection = (sectionId) => {
@@ -89,7 +89,7 @@ function HeroLayout() {
               animate={{ opacity: 1 }}
               transition={{ delay: 0.3, duration: 0.8 }}
             >
-              React Front-End Developer
+              Data Analyst | SQL, Excel, Python &amp; Power BI
             </motion.h2>
 
             {/* Animated Description with Typewriter */}
