@@ -4,8 +4,8 @@ import { Navigation, Pagination, Autoplay } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
-import hotelImg from "../assets/img/hotelDashboard.png";
-import jobImg from "../assets/img/jobDashboard.png";
+import hotelImg from "../assets/img/hoteldashboard.png";
+import jobImg from "../assets/img/jobdashboard.png";
 import ikeaImg from "../assets/img/ikeadashboard.png";
 
 const projects = [
